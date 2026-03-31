@@ -1,0 +1,70 @@
+.pile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.card {
+  position: relative;
+  width: 110px;
+  height: 160px;
+  border-radius: 5px;
+  /* Intricate crosshatch card back */
+  background:
+    repeating-linear-gradient( 45deg, rgba(255,255,255,0.028) 0px, rgba(255,255,255,0.028) 1px, transparent 1px, transparent 9px),
+    repeating-linear-gradient(-45deg, rgba(255,255,255,0.028) 0px, rgba(255,255,255,0.028) 1px, transparent 1px, transparent 9px),
+    radial-gradient(ellipse at 50% 50%, #1e2c44 0%, #101a2c 100%);
+  box-shadow:
+    0 0 0 1px #283848,
+    inset 0 0 0 1px rgba(255, 255, 255, 0.04),
+    0 5px 18px rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Decorative center ornament on card back */
+.card::before {
+  content: '✦';
+  position: absolute;
+  font-size: 3rem;
+  color: rgba(200, 150, 42, 0.12);
+  pointer-events: none;
+}
+
+.card::after {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(200, 150, 42, 0.08);
+  pointer-events: none;
+}
+
+.count {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-ui);
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: rgba(200, 150, 42, 0.65);
+  text-shadow: 0 0 12px rgba(200, 150, 42, 0.4);
+  letter-spacing: 0.06em;
+}
+
+.empty {
+  width: 110px;
+  height: 160px;
+  border-radius: 5px;
+  border: 1px dashed var(--border);
+  background: transparent;
+}
+
+.label {
+  font-family: var(--font-ui);
+  font-size: 0.58rem;
+  color: var(--text-faint);
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+}

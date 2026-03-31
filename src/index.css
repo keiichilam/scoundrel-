@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;500;600;700&family=IM+Fell+English:ital@0;1&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap');
+
+:root {
+  --bg:             #08060402;
+  --bg-base:        #0a0805;
+  --bg-warm:        #1c160f;
+  --surface:        #221c12;
+  --surface-2:      #2e2618;
+  --border:         #3d3220;
+  --border-mid:     #5a4730;
+  --border-light:   #7a6040;
+  --gold:           #c8962a;
+  --gold-bright:    #f0c060;
+  --parchment:      #e8d5a3;
+  --parchment-dim:  #b8a878;
+  --blood:          #8b2020;
+  --blood-bright:   #c43030;
+  --steel:          #3a5878;
+  --steel-bright:   #6898b8;
+  --text:           #d4c090;
+  --text-dim:       #7a6a48;
+  --text-faint:     #4a3c28;
+
+  --font-title: 'Cinzel Decorative', serif;
+  --font-ui:    'Cinzel', serif;
+  --font-card:  'IM Fell English', serif;
+  --font-body:  'Crimson Text', serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg-base);
+}
+
+body {
+  margin: 0;
+  background: var(--bg-base);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  font-family: var(--font-body);
+}
+
+button {
+  font-family: var(--font-ui);
+}
